@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birdwood Project - Executive Presentation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/black.css" id="theme">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/highlight/monokai.css">
+    <link rel="stylesheet" href="css/theme1-modern-dark.css" id="custom-theme">
+</head>
+<body>
+    <!-- Theme Switcher -->
+    <div id="theme-switcher">
+        <button onclick="switchTheme(1)">Modern Dark</button>
+        <button onclick="switchTheme(2)">Corporate Blue</button>
+        <button onclick="switchTheme(3)">Minimal White</button>
+        <button onclick="switchTheme(4)">Cyberpunk</button>
+        <button onclick="switchTheme(5)">Nature Green</button>
+    </div>
+
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Title Slide -->
+            <section>
+                <h1>Birdwood Project</h1>
+                <h2>Round 3 Executive Status Update</h2>
+                <p>September 30, 2025</p>
+                <p class="subtitle">Director Briefing Document</p>
+            </section>
+
+            <!-- Executive Summary -->
+            <section>
+                <h2>Executive Summary</h2>
+                <div class="exec-summary">
+                    <div class="summary-item success">
+                        <span class="icon">✓</span>
+                        <p><strong>Round 3 interim package delivered on schedule</strong> (September 19, 2025)</p>
+                    </div>
+                    <div class="summary-item critical">
+                        <span class="icon">⚠</span>
+                        <p><strong>Critical dependency:</strong> PE must resolve PSSE model issues by October 3</p>
+                    </div>
+                    <div class="summary-item warning">
+                        <span class="icon">⛔</span>
+                        <p><strong>Impact:</strong> Approximately 70% of remaining technical work streams are currently blocked</p>
+                    </div>
+                    <div class="summary-item info">
+                        <span class="icon">ℹ</span>
+                        <p><strong>5-week work stoppage</strong> occurred from August 21 to September 23 due to PE PSSE issues (not yet resolved)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project Overview -->
+            <section>
+                <h2>Project Overview</h2>
+                <div class="two-col-layout">
+                    <div>
+                        <h3>Duration & Progress</h3>
+                        <ul class="detail-list">
+                            <li><strong>Commenced:</strong> August 2023</li>
+                            <li><strong>Total Duration:</strong> 25 months to date</li>
+                            <li><strong>Completion:</strong> 3 of 4 major rounds complete (75%)</li>
+                            <li><strong>Current Phase:</strong> Round 3 final package preparation</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Budget & Resources</h3>
+                        <ul class="detail-list">
+                            <li><strong>Current Spend:</strong> $110,000</li>
+                            <li><strong>Status:</strong> Budget variation pending signature</li>
+                            <li><strong>Team Utilization:</strong> 30% active / 70% blocked</li>
+                            <li><strong>Vysus Resources:</strong> Available for immediate deployment</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline -->
+            <section data-background-color="#0d1117">
+                <h2>Project Timeline & Historical Context</h2>
+                <div id="timeline-container" style="height: 550px;"></div>
+                <p class="timeline-note">Historical pattern shows recurring delays: parameter tuning (June-July), AEMO issues (July 28), PE fixes (August 11), followed by 5-week work stoppage. Breaking this pattern requires proactive management intervention.</p>
+            </section>
+
+            <!-- Critical Issues Overview -->
+            <section>
+                <h2>Critical Issues Requiring Director Attention</h2>
+                <div class="issue-grid">
+                    <div class="issue-summary high">
+                        <div class="issue-header">
+                            <span class="issue-num">1</span>
+                            <h3>PSSE Model Issues</h3>
+                            <span class="priority-tag">HIGH PRIORITY</span>
+                        </div>
+                        <p class="issue-desc">PE identified 10 technical issues on September 24, with resolution committed for October 3. This blocks all benchmarking, DMAT studies, wide area studies, and issue tracker integration.</p>
+                    </div>
+                    <div class="issue-summary medium">
+                        <div class="issue-header">
+                            <span class="issue-num">2</span>
+                            <h3>AEMO Review Cycle</h3>
+                            <span class="priority-tag">MEDIUM PRIORITY</span>
+                        </div>
+                        <p class="issue-desc">AEMO will provide interim package feedback by October 13. Historical data suggests 2-4 weeks for incorporation. Naveen and Arif will lead response, supported by Vysus resources.</p>
+                    </div>
+                    <div class="issue-summary medium">
+                        <div class="issue-header">
+                            <span class="issue-num">3</span>
+                            <h3>Technical Compliance</h3>
+                            <span class="priority-tag">MEDIUM PRIORITY</span>
+                        </div>
+                        <p class="issue-desc">SSIAG studies reveal restrike and post-fault oscillation issues. No tripping observed in charging/discharging scenarios (positive). S52515 PSCAD model requires transmission to PE this week.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Issue 1 Detail -->
+            <section>
+                <section>
+                    <h2>Issue 1: PSSE Model Resolution</h2>
+                    <div class="issue-detail">
+                        <div class="status-bar critical">
+                            <span>HIGH PRIORITY</span>
+                            <span>BLOCKS 70% OF WORK</span>
+                        </div>
+
+                        <div class="content-grid">
+                            <div>
+                                <h3>Situation</h3>
+                                <ul class="compact">
+                                    <li>PE identified 10 technical PSSE issues on September 24, 2025</li>
+                                    <li>PE has committed to resolution by October 3, 2025</li>
+                                    <li>PE responded with confirmation of the October 3 date</li>
+                                    <li>This follows a 5-week work stoppage (Aug 21 - Sep 23)</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Impact</h3>
+                                <ul class="compact">
+                                    <li>Blocks benchmarking completion</li>
+                                    <li>Prevents DMAT studies execution</li>
+                                    <li>Halts wide area studies</li>
+                                    <li>Delays issue tracker integration</li>
+                                    <li>Affects NER clauses S52511, 13, 14, 16</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="action-required">
+                            <h3>Required Clarifications</h3>
+                            <ol>
+                                <li>Confirmation of PE's October 3 delivery capability and technical approach</li>
+                                <li>Specific PE accountability structure (Phillip + additional resources?)</li>
+                                <li>Contingency planning if October 3 deadline is missed</li>
+                                <li>Clarification on whether the 10 issues include benchmarking misalignment affecting NER clauses</li>
+                            </ol>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>PSSE Issue: Decision Required</h2>
+                    <div class="decision-box">
+                        <h3>Escalation Decision Point</h3>
+                        <p class="decision-question">Should we escalate to PE management immediately, or wait until September 30?</p>
+
+                        <div class="two-col-layout">
+                            <div class="option">
+                                <h4>Escalate Now (September 29)</h4>
+                                <p class="pros"><strong>Pros:</strong></p>
+                                <ul class="compact">
+                                    <li>Signals urgency and importance</li>
+                                    <li>Provides additional day for PE response</li>
+                                    <li>Aligns with proactive management approach</li>
+                                </ul>
+                                <p class="cons"><strong>Cons:</strong></p>
+                                <ul class="compact">
+                                    <li>May be perceived as overly aggressive</li>
+                                    <li>PE has already confirmed October 3</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <h4>Escalate September 30</h4>
+                                <p class="pros"><strong>Pros:</strong></p>
+                                <ul class="compact">
+                                    <li>Allows PE one more day to provide update</li>
+                                    <li>More diplomatic approach</li>
+                                    <li>Standard business timeline</li>
+                                </ul>
+                                <p class="cons"><strong>Cons:</strong></p>
+                                <ul class="compact">
+                                    <li>Reduces contingency planning time</li>
+                                    <li>Historical pattern suggests delays</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <!-- Issue 2 & 3 -->
+            <section>
+                <section>
+                    <h2>Issue 2: AEMO Review Cycle</h2>
+                    <div class="issue-detail">
+                        <div class="status-bar medium">
+                            <span>MEDIUM PRIORITY</span>
+                            <span>ON TRACK</span>
+                        </div>
+
+                        <div class="content-single">
+                            <h3>Current Status</h3>
+                            <p>AEMO will provide interim package feedback by October 13, 2025. Based on historical data, incorporation typically requires 2-4 weeks. Naveen and Arif will lead the response effort, with additional Vysus resources available for support as required.</p>
+
+                            <h3>Planned Actions</h3>
+                            <ul class="compact">
+                                <li>Identify key AEMO contact for pre-briefing opportunity</li>
+                                <li>Prepare Naveen and Arif for rapid response capability</li>
+                                <li>Allocate Vysus support resources in advance</li>
+                                <li>Establish 2-week target for feedback incorporation (aggressive timeline)</li>
+                            </ul>
+
+                            <h3>Risk Consideration</h3>
+                            <p>If AEMO feedback is extensive, the 2-4 week incorporation period may overlap with PE PSSE resolution activities, creating resource contention.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Issue 3: Technical Compliance</h2>
+                    <div class="issue-detail">
+                        <div class="status-bar medium">
+                            <span>MEDIUM PRIORITY</span>
+                            <span>ACTIVE WORK</span>
+                        </div>
+
+                        <div class="content-single">
+                            <h3>SSIAG Study Results</h3>
+                            <ul class="compact">
+                                <li><strong>Issues Identified:</strong> Restrike and post-fault oscillation behaviors</li>
+                                <li><strong>Positive Finding:</strong> No tripping observed in charging/discharging scenarios</li>
+                                <li><strong>Compliance Status:</strong> Specific NER clause impacts require identification</li>
+                            </ul>
+
+                            <h3>Immediate Requirements</h3>
+                            <ul class="compact">
+                                <li><strong>This Week:</strong> S52515 PSCAD model transmission to PE</li>
+                                <li><strong>Action Required:</strong> Identify responsible party for model delivery</li>
+                                <li><strong>Decision Needed:</strong> Can final package proceed with outstanding technical items?</li>
+                            </ul>
+
+                            <h3>Recommendation</h3>
+                            <p>Continue SSIAG tuning and documentation while blocked on PSSE issues. This maintains productivity and prepares for rapid integration once PE blockage is removed.</p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <!-- Critical Path -->
+            <section>
+                <h2>Critical Path Forward</h2>
+                <div class="critical-path">
+                    <div class="path-item critical">
+                        <div class="path-date">October 3, 2025</div>
+                        <h3>PE PSSE Resolution</h3>
+                        <p>PE delivers resolution to 10 PSSE technical issues</p>
+                        <p class="impact-note">Gates approximately 70% of remaining work</p>
+                    </div>
+                    <div class="path-arrow">▼</div>
+                    <div class="path-item">
+                        <div class="path-date">October 13, 2025</div>
+                        <h3>AEMO Feedback Receipt</h3>
+                        <p>AEMO provides Round 3 interim package review feedback</p>
+                        <p class="impact-note">2-4 week incorporation period expected</p>
+                    </div>
+                    <div class="path-arrow">▼</div>
+                    <div class="path-item">
+                        <div class="path-date">October 14-30, 2025</div>
+                        <h3>Feedback Integration & Studies</h3>
+                        <p>Execute benchmarking, DMAT, wide area studies</p>
+                        <p>Integrate AEMO feedback</p>
+                    </div>
+                    <div class="path-arrow">▼</div>
+                    <div class="path-item pending">
+                        <div class="path-date">TBD</div>
+                        <h3>Final Package Delivery</h3>
+                        <p>Complete final package submission</p>
+                        <p class="impact-note">Date confirmation required after October 3</p>
+                    </div>
+                </div>
+                <p class="note">Note: Round 3 has required 15 simulation iterations to date. Final package may require similar iterative effort.</p>
+            </section>
+
+            <!-- Resource Utilization -->
+            <section>
+                <h2>Current Resource Utilization</h2>
+                <div class="resource-layout">
+                    <div class="chart-container">
+                        <div id="resource-chart" style="height: 350px;"></div>
+                    </div>
+                    <div class="resource-breakdown">
+                        <div class="resource-section active">
+                            <h3>Active Work (30% Capacity)</h3>
+                            <ul class="compact">
+                                <li><strong>SSIAG Tuning:</strong> Addressing restrike and oscillation issues</li>
+                                <li><strong>Documentation:</strong> Updating project documentation and compliance records</li>
+                                <li><strong>Non-Dynamic PSSE:</strong> Issues not dependent on PE resolution</li>
+                                <li><strong>Preparatory Work:</strong> Opportunity exists for preparatory wide area study work</li>
+                            </ul>
+                        </div>
+                        <div class="resource-section blocked">
+                            <h3>Blocked Work (70% Capacity)</h3>
+                            <ul class="compact">
+                                <li><strong>Benchmarking Completion:</strong> Requires PE PSSE resolution</li>
+                                <li><strong>DMAT Studies:</strong> Cannot proceed without functional PSSE model</li>
+                                <li><strong>Wide Area Studies:</strong> Dependent on benchmarking completion</li>
+                                <li><strong>Issue Tracker Integration:</strong> Blocked by PSSE model issues</li>
+                            </ul>
+                            <p class="cost-note"><strong>Action Required:</strong> Quantify daily cost of 70% idle capacity</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Immediate Actions -->
+            <section>
+                <h2>Immediate Actions (September 29 - October 5)</h2>
+                <div class="action-grid">
+                    <div class="action-item">
+                        <h3>1. PE Delivery Management</h3>
+                        <p class="action-date">Issue raised: September 24, 2025</p>
+                        <ul class="action-list">
+                            <li><span class="checkbox">☐</span> Establish daily status calls with PE</li>
+                            <li><span class="checkbox">☐</span> Obtain written commitment confirmation</li>
+                            <li><span class="checkbox">☐</span> Assign ownership for daily PE check-ins</li>
+                            <li><span class="checkbox critical">⚠</span> <strong>DECISION:</strong> Escalate to PE management now or September 30?</li>
+                        </ul>
+                    </div>
+                    <div class="action-item">
+                        <h3>2. Resource Optimization</h3>
+                        <p class="action-status">Current utilization: 30% (70% blocked)</p>
+                        <ul class="action-list">
+                            <li><span class="checkbox">✓</span> Continue SSIAG tuning and documentation</li>
+                            <li><span class="checkbox">☐</span> Reassign blocked resources where possible</li>
+                            <li><span class="checkbox">☐</span> Develop blocked resource redeployment strategy</li>
+                            <li><span class="checkbox">☐</span> Quantify cost impact of idle capacity</li>
+                        </ul>
+                    </div>
+                    <div class="action-item">
+                        <h3>3. Technical Submissions</h3>
+                        <p class="action-date">Deadline: This week</p>
+                        <ul class="action-list">
+                            <li><span class="checkbox">☐</span> Confirm S52515 PSCAD model transmission to PE</li>
+                            <li><span class="checkbox">☐</span> Identify responsible party for delivery</li>
+                            <li><span class="checkbox">☐</span> Verify PE receipt and acknowledgment</li>
+                        </ul>
+                    </div>
+                    <div class="action-item">
+                        <h3>4. Contingency Planning</h3>
+                        <p class="action-date">Due: October 1, 2025</p>
+                        <ul class="action-list">
+                            <li><span class="checkbox">☐</span> Develop documented contingency plan if PE misses October 3</li>
+                            <li><span class="checkbox">☐</span> Identify alternative work streams</li>
+                            <li><span class="checkbox">☐</span> Schedule Tony Morton for October 4 contingency meeting</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stakeholder Assessment -->
+            <section>
+                <h2>Stakeholder Assessment</h2>
+                <div class="stakeholder-table">
+                    <div class="stakeholder-row header">
+                        <div>Stakeholder</div>
+                        <div>Status</div>
+                        <div>Current Position</div>
+                        <div>Recommended Action</div>
+                    </div>
+                    <div class="stakeholder-row on-track">
+                        <div><strong>AEMO</strong></div>
+                        <div><span class="status-badge success">✓ On Track</span></div>
+                        <div>October 13 feedback delivery commitment in place</div>
+                        <div>Identify key contact for pre-briefing opportunity</div>
+                    </div>
+                    <div class="stakeholder-row at-risk">
+                        <div><strong>PE</strong></div>
+                        <div><span class="status-badge critical">⚠ At Risk</span></div>
+                        <div>October 3 delivery commitment provided. Historical performance data needed.</div>
+                        <div>Establish daily status calls, escalation decision required</div>
+                    </div>
+                    <div class="stakeholder-row ready">
+                        <div><strong>Vysus Team</strong></div>
+                        <div><span class="status-badge info">→ Ready</span></div>
+                        <div>Team ready but underutilized (70% idle capacity)</div>
+                        <div>Quantify daily cost of idle capacity, optimize assignments</div>
+                    </div>
+                    <div class="stakeholder-row available">
+                        <div><strong>Senior Leadership</strong></div>
+                        <div><span class="status-badge success">✓ Available</span></div>
+                        <div>Tony Morton available for engagement</div>
+                        <div>Schedule October 4 contingency planning meeting</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Director Requirements -->
+            <section>
+                <h2>Director Information Requirements</h2>
+                <div class="requirements-timeline">
+                    <div class="req-section">
+                        <div class="req-date urgent">By September 30, 2025</div>
+                        <ul class="req-list">
+                            <li><span class="icon">📋</span> PE escalation decision (immediate vs. September 30)</li>
+                            <li><span class="icon">👥</span> Blocked resource redeployment strategy</li>
+                            <li><span class="icon">📞</span> Daily PE check-in ownership assignment</li>
+                            <li><span class="icon">✅</span> Tony Morton engagement confirmation</li>
+                        </ul>
+                    </div>
+                    <div class="req-section">
+                        <div class="req-date critical">By October 3, 2025</div>
+                        <ul class="req-list">
+                            <li><span class="icon">💰</span> Cost impact quantification beyond $110k variation</li>
+                            <li><span class="icon">✓</span> AEMO delivery commitment confirmation</li>
+                            <li><span class="icon">👥</span> PE accountability structure (Phillip + others)</li>
+                            <li><span class="icon">📋</span> Documented contingency plan delivery</li>
+                            <li><span class="icon">📊</span> Historical PE performance data</li>
+                        </ul>
+                    </div>
+                    <div class="req-section">
+                        <div class="req-date">By October 13, 2025</div>
+                        <ul class="req-list">
+                            <li><span class="icon">👥</span> Resource availability confirmation (Naveen/Arif)</li>
+                            <li><span class="icon">📊</span> Performance metrics framework</li>
+                            <li><span class="icon">🎯</span> Project completion criteria definition</li>
+                            <li><span class="icon">⚠</span> Risk register status update</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Analysis -->
+            <section>
+                <h2>Technical Analysis</h2>
+                <div class="technical-content">
+                    <h3>PSSE Model Issues Impact</h3>
+                    <p>The 10 PSSE model issues identified by PE on September 24 prevent progress on all critical path activities. Technical approach from PE is pending. Benchmarking misalignment affects NER clauses S52511, 13, 14, 16 and DMAT - <strong>clarification needed whether these are included in the 10 identified issues.</strong></p>
+
+                    <h3>Compliance Analysis</h3>
+                    <p>SSIAG compliance results show positive outcomes (no tripping in charging/discharging scenarios), however restrike and post-fault oscillation issues require resolution. <strong>Specific NER compliance clause impacts need identification.</strong></p>
+
+                    <h3>Historical Pattern Analysis</h3>
+                    <p>Project has experienced recurring delay pattern:</p>
+                    <ul class="compact">
+                        <li>June-July 2025: Parameter tuning delays</li>
+                        <li>July 28, 2025: AEMO issues emerged</li>
+                        <li>August 11, 2025: PE fixes implemented</li>
+                        <li>August 21 - September 23, 2025: 5-week work stoppage</li>
+                        <li>September 24, 2025: 10 new PSSE issues identified</li>
+                    </ul>
+                    <p><strong>Breaking this pattern requires proactive management and daily oversight.</strong></p>
+
+                    <h3>Work Distribution Opportunity</h3>
+                    <p>While 70% of capacity is blocked, opportunity exists for preparatory wide area study work that can accelerate final package delivery once PE blockage is removed.</p>
+                </div>
+            </section>
+
+            <!-- Recommendations -->
+            <section>
+                <h2>Strategic Recommendations</h2>
+                <div class="recommendations-list">
+                    <div class="recommendation">
+                        <div class="rec-number">1</div>
+                        <div class="rec-content">
+                            <h3>Implement Daily PE Status Reviews Immediately</h3>
+                            <p>Given historical pattern of delays and current 5-week stoppage impact, establish daily status calls with PE starting September 30. Assign dedicated relationship manager to maintain pressure and visibility on October 3 delivery commitment.</p>
+                        </div>
+                    </div>
+                    <div class="recommendation">
+                        <div class="rec-number">2</div>
+                        <div class="rec-content">
+                            <h3>Develop Documented Contingency Plan by October 1</h3>
+                            <p>Prepare comprehensive contingency plan addressing scenario where PE misses October 3 deadline. Include alternative work streams, resource reallocation options, and escalation procedures. Schedule Tony Morton for October 4 review.</p>
+                        </div>
+                    </div>
+                    <div class="recommendation">
+                        <div class="rec-number">3</div>
+                        <div class="rec-content">
+                            <h3>Prepare Full Team Mobilization for October 3</h3>
+                            <p>Position Vysus team for immediate deployment upon PE PSSE resolution. Pre-plan work allocation to enable rapid execution of benchmarking, DMAT, and wide area studies. Target aggressive timeline to recover schedule.</p>
+                        </div>
+                    </div>
+                    <div class="recommendation">
+                        <div class="rec-number">4</div>
+                        <div class="rec-content">
+                            <h3>Assign Dedicated PE Relationship Manager</h3>
+                            <p>Designate single point of contact for all PE communications and status tracking. This individual should conduct daily check-ins, maintain detailed log of commitments and deliverables, and provide daily status reports to project leadership.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Summary -->
+            <section>
+                <h2>Summary & Next Steps</h2>
+                <div class="summary-grid">
+                    <div class="summary-col">
+                        <h3>Key Achievements</h3>
+                        <ul class="compact">
+                            <li>Round 3 interim package delivered on schedule</li>
+                            <li>75% project completion (3 of 4 rounds)</li>
+                            <li>SSIAG studies showing positive results</li>
+                            <li>Team ready for rapid mobilization</li>
+                        </ul>
+                    </div>
+                    <div class="summary-col">
+                        <h3>Critical Risks</h3>
+                        <ul class="compact">
+                            <li>70% of work blocked by PE PSSE issues</li>
+                            <li>Historical pattern of recurring delays</li>
+                            <li>Resource underutilization costs</li>
+                            <li>October 3 deadline dependency</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="next-steps">
+                    <h3>Immediate Next Steps (This Week)</h3>
+                    <ol>
+                        <li><strong>September 30:</strong> Decide PE management escalation timing</li>
+                        <li><strong>September 30:</strong> Establish daily PE status review process</li>
+                        <li><strong>October 1:</strong> Deliver documented contingency plan</li>
+                        <li><strong>October 3:</strong> PE PSSE resolution delivery (critical gate)</li>
+                        <li><strong>October 4:</strong> Contingency review meeting with Tony Morton (if needed)</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Questions -->
+            <section>
+                <h1>Questions & Discussion</h1>
+                <div class="contact-info">
+                    <p>Birdwood Project Team</p>
+                    <p class="date">September 30, 2025</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/zoom/zoom.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/timeline.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/theme-switcher.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'slide',
+            transitionSpeed: 'default',
+            center: true,
+            width: 1280,
+            height: 720,
+            margin: 0.04,
+            minScale: 0.2,
+            maxScale: 2.0,
+            plugins: [ RevealHighlight, RevealNotes, RevealZoom ],
+            progress: true,
+            slideNumber: 'c/t',
+            overview: true,
+            keyboard: true
+        });
+    </script>
+</body>
+</html>

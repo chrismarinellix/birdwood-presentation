@@ -1,0 +1,20 @@
+{
+  "name": "birdwood-presentation",
+  "version": "1.0.0",
+  "description": "Birdwood Project Executive Presentation with Reveal.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "presentation",
+    "reveal.js",
+    "birdwood"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
